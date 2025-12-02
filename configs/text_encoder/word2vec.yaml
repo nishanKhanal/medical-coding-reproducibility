@@ -7,4 +7,4 @@ configs:
     vector_size: 100
     min_count: 0
     workers: 4
-    epochs: 5
+    epochs: 5 # 5

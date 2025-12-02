@@ -15,6 +15,7 @@ class Word2Vec(BaseTextEncoder):
 
     def __init__(self, config: OmegaConf, model: Optional[w2v.Word2Vec] = None) -> None:
         super().__init__(config)
+        print("Initializing Word2Vec text encoder...")
         self.model = model
         self.tokeniser = word_tokenizer
 
@@ -78,7 +79,12 @@ class Word2Vec(BaseTextEncoder):
         Args:
             texts (Iterable[str]): The texts to fit the word2vec model to.
         """
+        print("len(texts):", len(texts))
+        print("texts[0]:", texts[0])
         sentences = [self.tokeniser(sentence) for sentence in texts]
+        print("len(sentences):", len(sentences))
+        print("sentences[0]:", sentences[0])
+
         self.model = w2v.Word2Vec(sentences, **self.config.model_configs)
         self.remove_rare_words(texts, self.config.min_document_count)
         vec = np.random.randn(self.embedding_size)

@@ -101,6 +101,8 @@ class WandbCallback(BaseCallback):
             wandb_cfg["data_info"] = trainer.lookups.data_info
             OmegaConf.save(trainer.config, trainer.experiment_path / "config.yaml")
 
+        # self.config.pop('dir', None)
+        print(self.config)
         wandb.init(
             config=wandb_cfg,
             settings=wandb.Settings(start_method="thread"),

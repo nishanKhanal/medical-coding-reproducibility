@@ -52,7 +52,8 @@ class Trainer:
         self.use_amp = config.trainer.use_amp
         self.threshold_tuning = config.trainer.threshold_tuning
         self.gradient_scaler = torch.cuda.amp.GradScaler(enabled=self.use_amp)
-        self.experiment_path = Path(mkdtemp())
+        # self.experiment_path = Path(mkdtemp())
+        self.experiment_path = Path("/mnt/projects/zhuangyo_project/khanalni/kdd_project/medical-coding-reproducibility/experiments/")
         self.current_val_results = None
         self.stop_training = False
         self.best_db = 0.5
@@ -373,4 +374,5 @@ class Trainer:
     def save_final_model(self) -> None:
         self.save_checkpoint("final_model.pt")
         self.save_transforms()
+        print("Saved final model to {}".format(self.experiment_path / "final_model.pt"))
         OmegaConf.save(self.config, self.experiment_path / "config.yaml")

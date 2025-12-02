@@ -64,6 +64,7 @@ def main(cfg: OmegaConf) -> None:
     pprint(f"CUDA_VISIBLE_DEVICES: {os.environ['CUDA_VISIBLE_DEVICES']}")
 
     data = data_pipeline(config=cfg.data)
+    print(cfg)
 
     text_encoder = get_text_encoder(
         config=cfg.text_encoder, data_dir=cfg.data.dir, texts=data.get_train_documents

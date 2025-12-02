@@ -1,0 +1,9 @@
+name: HuggingFaceTokenizer
+configs: 
+  model_path: /mnt/projects/zhuangyo_project/khanalni/kdd_project/medical-coding-reproducibility/models/RoBERTa-base-PM-M3-Voc/RoBERTa-base-PM-M3-Voc-hf
+  add_special_token: true
+  padding: false
+  use_fast: true
+  do_lower_case: true
+  max_length: null
+  truncation: false

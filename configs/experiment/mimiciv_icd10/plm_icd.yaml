@@ -5,7 +5,7 @@ defaults:
   - override /data: mimiciv_icd10
   - override /lr_scheduler: warmup_linear_decay
   - override /dataset: huggingface
-  - override /text_transform: huggingface
+  - override /text_transform: huggingface_roberta
   - override /optimizer: adamw
   - override /callbacks: mean_average_precision
   

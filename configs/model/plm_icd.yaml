@@ -1,4 +1,4 @@
 name: PLMICD
 configs:
-  model_path: /path/to/RoBERTa-base-PM-M3-Voc-hf
+  model_path: /mnt/projects/zhuangyo_project/khanalni/kdd_project/medical-coding-reproducibility/models/RoBERTa-base-PM-M3-Voc/RoBERTa-base-PM-M3-Voc-hf
 

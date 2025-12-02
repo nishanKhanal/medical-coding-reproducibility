@@ -1,0 +1,3 @@
+name: PLMICD_MedEmbed
+configs:
+  model_path: /mnt/projects/zhuangyo_project/khanalni/kdd_project/medical-coding-reproducibility/models/medembed/MedEmbed-base-v0.1

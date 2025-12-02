@@ -104,6 +104,7 @@ output_dir_icd10 = Path(DATA_DIRECTORY_MIMICIV_ICD10)
 output_dir_icd10.mkdir(parents=True, exist_ok=True)
 
 # Load the data
+# mimic_notes = pd.read_csv(download_dir_note / "note/discharge.csv.gz")
 mimic_notes = load_gz_file_into_df(download_dir_note / "note/discharge.csv.gz")
 mimic_proc = load_gz_file_into_df(
     download_dir / "hosp/procedures_icd.csv.gz", dtype={"icd_code": str}
